@@ -6,4 +6,6 @@
 
 Bounty: [Battery at 12 Percent: The Funniest One-Line Excuse](https://make.fun/bounty/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d)
 
-The battery audits itself: most of its charge went to satellite GPS so a weather app could announce "here," and at 12% it stops locating you and tells you to find yourself. Run `python3 main.py` and it validates the one line (1–140 characters) and writes it to `/output/entry.txt` as UTF-8.
+> I didn't die at 12% — I audited us. Eighty-eight percent went to your 'quick check'; I'm keeping the rest as evidence.
+
+The battery does not die — it audits. At 12% it presents the ledger: eighty-eight percent went to the owner's "quick check," and it is keeping the rest as evidence, turning a low-battery warning into a forensic accusation against the person who drained it. Run `python3 main.py` and it validates the one line (1–140 characters) and writes it to `/output/entry.txt` as UTF-8.
